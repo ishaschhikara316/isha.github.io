@@ -4,3 +4,21 @@
 # Ignore all .md files except README.md
 *.md
 !README.md
+
+# AI assistant / editor config
+.claude/
+.claude-flow/
+.mcp.json
+.cursorrules
+.windsurfrules
+.opencode.json
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+
+# Nested analysis workspace (own project, not part of the site)
+pilot-analysis/
+
+# Build artifacts / junk
+*.log
+.DS_Store

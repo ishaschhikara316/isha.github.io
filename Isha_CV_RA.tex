@@ -1,0 +1,91 @@
+\documentclass{article}
+\usepackage{scimisc-cv}
+\usepackage[colorlinks=true, urlcolor=blue, linkcolor=blue, pdfborder={0 0 0}]{hyperref}
+\title{Isha Chhikara CV (Research Assistant)}
+\author{Isha Chhikara}
+\date{}
+
+%% Custom commands are defined in scimisc-cv.sty
+%% RESEARCH ASSISTANT variant (serves lab-based RA roles, e.g. cancer genetics / molecular biology).
+%% Skills lead with bioinformatics (a common desirable) + real molecular and in-vivo experience;
+%% manuscripts sit below experience. Honest: no cell-culture/organoid/spatial/chromatin claimed
+%% (train-on-the-job gaps, owned in the cover statement).
+\cvname{ISHA CHHIKARA}
+\cvpersonalinfo{
+Banasthali Vidyapith, Rajasthan \cvinfosep
+\href{mailto:isha.s.chhikara316@gmail.com}{isha.s.chhikara316@gmail.com}
+\cvinfosep
+\href{https://www.linkedin.com/in/isha-5661a3378/}{linkedin.com/in/isha}
+\cvinfosep
+\href{https://github.com/ishaschhikara316}{github/ishaschhikara316}
+\cvinfosep
+\href{https://ishaschhikara316.github.io/isha}{Portfolio}
+}
+
+\begin{document}
+
+\makecvtitle
+
+\section{Education}
+
+\begin{itemize}
+\item \textbf{MSc Life Sciences}, Banasthali Vidyapith, 2025--26 \\
+\textit{Thesis: CRISPR-Cas9 delivery bottlenecks in hepatocellular carcinoma arising in fibrotic liver tissue}
+\item \textbf{BSc Hons Zoology, Silver Medallist}, Banasthali Vidyapith, 2021--25
+\end{itemize}
+
+\section{Technical Skills}
+
+\begin{itemize}
+\item \textbf{Bioinformatics \& Data:} Python (Pandas, scikit-learn, Lifelines), R (Limma, ggplot2), TCGA/GEO/ICGC mining, differential expression, gene-expression, survival \& copy-number analysis, multi-cohort validation, Git, LaTeX
+\item \textbf{Molecular \& Wet Lab:} basic molecular genetics, CRISPR-Cas9 sgRNA design and \textit{in silico} off-target analysis (Benchling); DNA/protein extraction; oxidative-stress and biochemical assays (MDA, GSH, SOD, Lowry/Bradford); tissue dissection; \textit{in vivo} rodent handling
+\item \textbf{Cancer Biology:} tumour immune microenvironment, chromosomal instability, prognostic gene-signature and biomarker analysis
+\item \textbf{Tools:} Benchling, BioRender, GraphPad Prism, cBioPortal, ImageJ, Autodesk Fusion 360
+\item \textbf{Languages:} English (Professional Proficiency), Hindi (Native), French (Beginner)
+\end{itemize}
+
+\section{Research Experience}
+
+\cvsubsection{Independent Research -- Computational Oncology}[]
+[Cancer Genomics \& Bioinformatics][2025 -- Present]
+
+\begin{itemize}
+\item Built and validated \textbf{three multi-cohort HCC prognostic frameworks} in Python and R across TCGA-LIHC, GEO, and ICGC, using LASSO-Cox regression, survival analysis, and differential expression; every pipeline is public and reproducible. \href{https://github.com/ishaschhikara316/hcc-ros-signature}{[Code]}
+\item Developed a \textbf{counterfactual-mediation pipeline} linking chromosomal instability to the tumour immune response, validated at single-cell resolution and stress-tested with adversarial controls for tumour purity and proliferation. \href{https://github.com/ishaschhikara316/etiology-cx}{[Code]}
+\item Performed differential expression analysis (R/Limma) on GSE76427 (n=115), identifying \textbf{CD133 (PROM1)} as an upregulated cancer stem-cell marker with therapeutic relevance. \href{https://github.com/ishaschhikara316/HCC-Differential-Expression}{[Code]}
+\item Built \href{https://ishaschhikara316.github.io/hcc-omniscope/}{HCC OmniScope}, an interactive 3D visualization tool integrating gene networks, cell atlases (Human Protein Atlas; 14 tissues, 85 cell types), patient survival landscapes, and drug-target maps. \href{https://github.com/ishaschhikara316/hcc-omniscope}{[Code]}
+\end{itemize}
+
+\cvsubsection{Defence Institute of Physiology and Allied Sciences (DIPAS), DRDO}[New Delhi, India]
+[Research Trainee | Supervisor: Dr. Priyanka Sharma][Apr 2025 to Jun 2025]
+
+\begin{itemize}
+\item \textbf{In vivo studies:} Handled and ran high-altitude-stress studies on \textbf{50+ Wistar rats}, generating blood-gas and lactate datasets that validated the institute's acclimatization protocols.
+\item \textbf{Molecular \& biochemical assays:} Optimized the Malondialdehyde (MDA) oxidative-stress assay across \textbf{100+ tissue samples} to \textbf{95\% reproducibility (CV $<$ 5\%)}, cutting reagent use by 15\% through iterative protocol refinement.
+\item \textbf{Sample processing:} Managed the tissue workflow from ethical dissection (liver, heart, lung) to \textbf{DNA/protein extraction} ($>$2 mg/ml yield) for downstream analysis.
+\item \textbf{Physiological monitoring:} Conducted Cardiopulmonary Exercise Testing (CPET), recording \textbf{200+ data points} for $VO_2$ max and metabolic thresholds, and delivered the report to the institute.
+\end{itemize}
+
+\cvsubsection{EduTech Life in association with Mechanica 2025, IIT Madras}[Remote, India]
+[Research Trainee - Regenerative Medicine][May 2025 to Jun 2025]
+
+\begin{itemize}
+\item \textbf{Gene editing (in silico):} Designed \textbf{5 CRISPR sgRNA constructs} (Benchling) targeting liver-specific oncogenes, with off-target analysis achieving $>$80\% predicted on-target efficiency.
+\item \textbf{Scaffold design \& regulatory:} Designed \textbf{3 biopolymer scaffolds} (Autodesk Fusion 360; 100--200 $\mu$m pores validated \textit{in silico}) and presented an FDA Phase I/II regulatory strategy to a review panel, receiving distinction for technical feasibility.
+\end{itemize}
+
+\section{Manuscripts \textnormal{\small(In Preparation; First-Author, Not Yet Submitted)}}
+
+\begin{enumerate}
+\item \textbf{A 9-Gene High-Altitude Adaptation Prognostic Signature for HCC.} LASSO-Cox on TCGA-LIHC, validated in 3 external cohorts (n=568); C-index 0.671. \href{https://github.com/ishaschhikara316/hcc-altitude-signature}{[Code]}
+\item \textbf{An 11-Gene ROS/Ferroptosis Prognostic Signature for HCC.} Validated across 4 cohorts including ICGC (n=646); C-index 0.700; with immune-infiltration and drug-sensitivity analyses. \href{https://github.com/ishaschhikara316/hcc-ros-signature}{[Code]}
+\item \textbf{Dual-Axis NRF2 Convergence in HCC}, integrating the two signatures above; combined C-index 0.715, with the HMOX1/HMOX2 ratio as a candidate biomarker. \href{https://github.com/ishaschhikara316/hcc-nrf2-convergence}{[Code]}
+\end{enumerate}
+
+\section{Awards \& Leadership}
+\begin{itemize}
+\item \textbf{Silver Medal}, BSc Hons Zoology, Banasthali Vidyapith (2025)
+\item Orchestrated the university's flagship annual festival, leading a team of 50+ students as an undergraduate
+\end{itemize}
+
+\end{document}
